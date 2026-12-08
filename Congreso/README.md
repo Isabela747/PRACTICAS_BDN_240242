@@ -6,7 +6,7 @@ Este proyecto presenta una línea del tiempo interactiva que permite visualizar 
 
 ### Visualización del proyecto
 
-**[Consultar Línea del Tiempo – Congreso NEXT 2026](https://github.com/Isabela747/PRACTICAS_BDN_240242/blob/master/Congreso/index.html)**
+**[Consultar Línea del Tiempo – Congreso NEXT 2026](https://isabela747.github.io/PRACTICAS_BDN_240242/Congreso/)**
 
 ### Herramientas utilizadas
 - **Archify:** creación de la línea del tiempo.
